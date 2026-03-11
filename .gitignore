@@ -1,0 +1,6 @@
+data/raw/
+data/cleaned/
+.env
+__pycache__/
+*.parquet
+*.csv
